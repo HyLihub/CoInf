@@ -34,6 +34,23 @@ coinf/sensor.py       # which capability features to watch
 coinf/escalator.py    # when to stop the SLM and escalate
 ```
 
+# Dataset
+
+`data/token_logprobs.csv` is the column layout of an SLM decoding trace. The file in this repository contains the header only.
+
+Each row is one candidate token at one decoding step. Rows with the same `task_id` and `step` belong to the same position. `generated_token` is the token the SLM actually emitted there, and it is repeated on every candidate row of that step. Candidates are ordered by `rank`; the row with `rank` 1 is the emitted token.
+
+| Column | Meaning |
+| --- | --- |
+| `task_id` | Identifier of the query |
+| `step` | Decoding step, starting from 0 |
+| `generated_token` | Token emitted at this step |
+| `candidate_token` | One candidate considered at this step |
+| `probability` | Probability of that candidate |
+| `logprob` | Log-probability of that candidate |
+| `rank` | Rank of that candidate; 1 is the emitted token |
+
+
 # Citation
 
 If you find CoInf useful for your research, please cite:
@@ -49,4 +66,4 @@ If you find CoInf useful for your research, please cite:
 
 ---
 
-We are building further on this work. Please contact the second author if you have any questions.
+**We are building further on this work. Please contact the second author if you have any questions.**
