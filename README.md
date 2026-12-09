@@ -54,4 +54,4 @@ Each row is one candidate token at one decoding step. Rows with the same `task_i
 
 # Notice
 
-We are building further on this work. Please contact the second author, Weijia Shi(swj957@nudt.edu.cn), if you have any questions.
+We are building further on this work. Please contact the second author, Weijia Shi (swj957@nudt.edu.cn), if you have any questions.
