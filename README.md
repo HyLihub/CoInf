@@ -39,7 +39,7 @@ coinf/escalator.py    # when to stop the SLM and escalate
 If you find CoInf useful for your research, please cite:
 
 ```bibtex
-@inproceedings{li2027coinf,
+@inproceedings{licoinf,
   title={Hold or Fold: Capability-Aware Efficient Collaborative Inference between Small and Large Language Models},
   author={Li, Haoyang and Shi, Weijia and Zhang, Zhaoyuan and Huang, Zhen and Yang, Yifan and Liu, Zhihuang and Zhou, Huan and Zhao, Baokang and Dong, Dezun},
   booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
