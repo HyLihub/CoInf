@@ -50,20 +50,6 @@ Each row is one candidate token at one decoding step. Rows with the same `task_i
 | `logprob` | Log-probability of that candidate |
 | `rank` | Rank of that candidate; 1 is the emitted token |
 
-
-# Citation
-
-If you find CoInf useful for your research, please cite:
-
-```bibtex
-@inproceedings{licoinf,
-  title={Hold or Fold: Capability-Aware Efficient Collaborative Inference between Small and Large Language Models},
-  author={Li, Haoyang and Shi, Weijia and Zhang, Zhaoyuan and Huang, Zhen and Yang, Yifan and Liu, Zhihuang and Zhou, Huan and Zhao, Baokang and Dong, Dezun},
-  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
-  year={2027}
-}
-```
-
 ---
 
 **We are building further on this work. Please contact the second author if you have any questions.**
