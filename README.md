@@ -36,7 +36,7 @@ coinf/escalator.py    # when to stop the SLM and escalate
 
 # Dataset
 
-`data/token_logprobs.csv` is the column layout of an SLM decoding trace. The file in this repository contains the header only.
+`data/trace.csv` is the column layout of an SLM decoding trace. The file in this repository contains the header only.
 
 Each row is one candidate token at one decoding step. Rows with the same `task_id` and `step` belong to the same position. `generated_token` is the token the SLM actually emitted there, and it is repeated on every candidate row of that step. Candidates are ordered by `rank`; the row with `rank` 1 is the emitted token.
 
