@@ -20,7 +20,7 @@ CoInf makes the collaboration decision while the SLM is still decoding. A short 
 
 The overview above has two stages.
 
-- **Query-Adaptive Capability Sensor** (the synthesizer in the figure). The useful capability evidence is not the same for every query, in either membership or size. After the warm-up, the sensor keeps a subset that fits the query at hand, and that subset is what later steps rely on.
+- **Query-Adaptive Capability Sensor**. The useful capability evidence is not the same for every query, in either membership or size. After the warm-up, the sensor keeps a subset that fits the query at hand, and that subset is what later steps rely on.
 - **Prefix Early-Exit Escalator.** Decoding continues under the selected subset. The escalator maintains one capability-risk score for that subset. Crossing the escalation boundary stops the SLM and passes the query to the LLM. If the boundary is never crossed, the completed SLM response is the answer. The boundary is the point at which further SLM tokens are no longer worth their cost.
 
 **Hold** means the SLM finishes the query. **Fold** means the query is handed to the LLM before that happens.
